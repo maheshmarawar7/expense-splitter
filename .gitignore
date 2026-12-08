@@ -1,0 +1,51 @@
+# ==========================================
+# Root level
+# ==========================================
+.DS_Store
+Thumbs.db
+.env
+.env.local
+*.log
+npm-debug.log*
+
+# ==========================================
+# Backend (Spring Boot / Maven)
+# ==========================================
+backend/target/
+backend/*.iml
+backend/.classpath
+backend/.project
+backend/.settings/
+backend/out/
+backend/.mvn/
+backend/*.jar
+backend/*.war
+backend/*.ear
+
+# ==========================================
+# Frontend (React / Vite / Node)
+# ==========================================
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/*.local
+frontend/.env
+frontend/.env.local
+frontend/.env.*.local
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
+# ==========================================
+# IDE
+# ==========================================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ==========================================
+# OS
+# ==========================================
+__MACOSX/
